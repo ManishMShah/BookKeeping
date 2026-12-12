@@ -67,6 +67,7 @@ TXN,2026-01-10,T003,Cash,,Credit,1200.00,Pay rent
 ```
 
 3. Run the Application
+```
 Run from Visual Studio (Ctrl + F5) or pass arguments via command line:
 -  BookKeeping.exe transactions.csv 2026-01-31 ".\SQLEXPRESS" BookkeepingDB
 
@@ -76,9 +77,10 @@ MSSQL Database Schema & Queries
 -  dbo.JournalEntries — Full double-entry transaction log
 -  dbo.AuditIssues — Line-by-line errors, warnings, and corrective suggestions
 -  dbo.FinancialStatements — Generated Income Statement and Balance Sheet line items
+```
 
 ## Run the following in SSMS to view formatted decimal reports:
-
+```
 USE BookkeepingDB;
 GO
 SELECT 
@@ -89,6 +91,7 @@ SELECT
     CAST(AmountCents / 100.0 AS DECIMAL(18, 2)) AS Amount
 FROM dbo.FinancialStatements
 ORDER BY RowID;
+```
 
 ## License
 This project is open-source and available under the MIT License.
