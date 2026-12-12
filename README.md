@@ -51,6 +51,7 @@ Optional: OpenXLSX (via vcpkg) if you want direct .xlsx reading without saving s
 Format your spreadsheet with the following 8 columns:
 
 ## Code Snippet:
+```csv
 RowType,Date,TxnID,Account,Type,Side,Amount,Description
 ACCOUNT,,,Cash,Asset,,,
 ACCOUNT,,,Accounts Payable,Liability,,,
@@ -63,6 +64,7 @@ TXN,2026-01-05,T002,Cash,,Debit,2500.50,Cash sale
 TXN,2026-01-05,T002,Sales,,Credit,2500.50,Cash sale
 TXN,2026-01-10,T003,Rent Expense,,Debit,1200.00,Pay rent
 TXN,2026-01-10,T003,Cash,,Credit,1200.00,Pay rent
+```
 
 3. Run the Application
 Run from Visual Studio (Ctrl + F5) or pass arguments via command line:
