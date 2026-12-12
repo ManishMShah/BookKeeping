@@ -32,14 +32,15 @@ BookKeeping/
 ├── SqlExporter.hpp/.cpp # Native Windows ODBC exporter for Microsoft SQL Server
 ├── main.cpp             # CLI entry point
 └── transactions.csv     # Sample bookkeeping input file
+```
 
-Prerequisites
+## Prerequisites
 OS: Windows 10 / 11
 Compiler / IDE: Visual Studio 2022 or newer with Desktop development with C++ (MSVC, ISO C++20 /std:c++20)
 Database: Microsoft SQL Server (Express or Developer Edition) + SQL Server Management Studio (SSMS)
 Optional: OpenXLSX (via vcpkg) if you want direct .xlsx reading without saving spreadsheets as .csv
 
-Getting Started
+## Getting Started
 1. Build the Project
 1.  Clone this repository and open BookKeeping.sln (or BookKeeping.vcxproj) in Visual Studio.
 2.  Select x64 (Debug or Release) as the target platform.
@@ -49,7 +50,7 @@ Getting Started
 2. Prepare Your Input CSV (transactions.csv)
 Format your spreadsheet with the following 8 columns:
 
-Code Snippet:
+## Code Snippet:
 RowType,Date,TxnID,Account,Type,Side,Amount,Description
 ACCOUNT,,,Cash,Asset,,,
 ACCOUNT,,,Accounts Payable,Liability,,,
@@ -74,7 +75,7 @@ MSSQL Database Schema & Queries
 -  dbo.AuditIssues — Line-by-line errors, warnings, and corrective suggestions
 -  dbo.FinancialStatements — Generated Income Statement and Balance Sheet line items
 
-Run the following in SSMS to view formatted decimal reports:
+## Run the following in SSMS to view formatted decimal reports:
 
 USE BookkeepingDB;
 GO
@@ -87,5 +88,5 @@ SELECT
 FROM dbo.FinancialStatements
 ORDER BY RowID;
 
-License
+## License
 This project is open-source and available under the MIT License.
