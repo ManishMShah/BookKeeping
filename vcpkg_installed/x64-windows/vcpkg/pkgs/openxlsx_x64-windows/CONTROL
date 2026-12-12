@@ -1,0 +1,7 @@
+Package: openxlsx
+Version: 0.5.1
+Depends: boost-nowide, miniz, pugixml, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6584810d545075d8446c2303ff16c36cc9d8bb8ca599df5803d706d534d12ca3
+Description: OpenXLSX is a C++ library for reading, writing, creating and modifying Microsoft Excel® files, with the .xlsx format.

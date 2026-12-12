@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BookKeeping/BookKeeping.vcxproj" Id="8432cf8e-e619-42dd-9cc5-3eda31cc6a99" />
+</Solution>

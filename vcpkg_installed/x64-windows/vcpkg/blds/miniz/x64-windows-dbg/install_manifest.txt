@@ -1,0 +1,13 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/lib/pkgconfig/miniz.pc
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/lib/miniz.lib
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/bin/miniz.dll
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/lib/cmake/miniz/minizTargets.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/lib/cmake/miniz/minizTargets-debug.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/lib/cmake/miniz/minizConfig.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/lib/cmake/miniz/minizConfigVersion.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/include/miniz/miniz.h
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/include/miniz/miniz_common.h
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/include/miniz/miniz_tdef.h
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/include/miniz/miniz_tinfl.h
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/include/miniz/miniz_zip.h
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows/debug/include/miniz/miniz_export.h

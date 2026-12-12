@@ -1,0 +1,7 @@
+Package: boost-config
+Version: 1.92.0
+Depends: boost-cmake, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6c749fe54c99879c706586c68bffa7c4421d6b0d92ac259b6d6fa1f9a1070db6
+Description: Boost config module

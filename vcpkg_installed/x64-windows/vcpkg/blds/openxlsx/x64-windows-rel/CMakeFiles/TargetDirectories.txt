@@ -1,0 +1,15 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/package.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/package_source.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/edit_cache.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/rebuild_cache.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/list_install_components.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/install.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/CMakeFiles/install/local.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/OpenXLSX.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/package.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/package_source.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/edit_cache.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/rebuild_cache.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/list_install_components.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/install.dir
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-rel/OpenXLSX/CMakeFiles/install/local.dir

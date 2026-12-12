@@ -1,0 +1,7 @@
+Package: boost-scope
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a6377d14fbec3c87fbcbdcc62eee8ebce78f02fc8712dbdf265e5da91f6b42dd
+Description: Boost scope module

@@ -1,0 +1,7 @@
+Package: boost-compat
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 966f8c4276500e2889c22650dbe99c1ae9b9699bc23a8700087a8b4a55b539cb
+Description: Boost compat module

@@ -1,0 +1,7 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/include/boost/assert/source_location.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/include/boost/assert.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/include/boost/current_function.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/share/boost-1.92.0/assert/boost_assert.natvis
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/lib/cmake/boost_assert-1.92.0/boost_assert-targets.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/lib/cmake/boost_assert-1.92.0/boost_assert-config.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-assert_x64-windows/lib/cmake/boost_assert-1.92.0/boost_assert-config-version.cmake

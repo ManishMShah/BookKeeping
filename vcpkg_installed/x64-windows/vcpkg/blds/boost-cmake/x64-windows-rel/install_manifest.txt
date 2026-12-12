@@ -1,0 +1,2 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-cmake_x64-windows/share/boost/BoostConfigVersion.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-cmake_x64-windows/share/boost/BoostConfig.cmake

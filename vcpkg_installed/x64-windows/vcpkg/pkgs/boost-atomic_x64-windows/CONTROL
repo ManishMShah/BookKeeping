@@ -1,0 +1,7 @@
+Package: boost-atomic
+Version: 1.92.0
+Depends: boost-align, boost-assert, boost-cmake, boost-config, boost-headers, boost-predef, boost-preprocessor, boost-type-traits, boost-winapi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 54ae67cd508e1e2103c0f940052ce86e551e344448e46d734c89e5fc940e3518
+Description: Boost atomic module

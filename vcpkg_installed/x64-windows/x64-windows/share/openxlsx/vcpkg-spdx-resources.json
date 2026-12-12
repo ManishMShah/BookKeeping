@@ -1,0 +1,19 @@
+{
+  "packages": [
+{
+  "SPDXID" : "SPDXRef-resource-0",
+  "checksums" : 
+  [
+    {
+      "algorithm" : "SHA512",
+      "checksumValue" : "deeba306385569161a4c0f351a8be86222524392bffa263b90dd6f142369fc0ddfa46622536c858ef5f4eff75b70b19d642994b5e301cb4e7ead8872babe8ee4"
+    }
+  ],
+  "copyrightText" : "NOASSERTION",
+  "downloadLocation" : "git+https://github.com/troldal/OpenXLSX@2eb596ac69d5ef8c1a1be1de8ee481b5ce39baea",
+  "licenseConcluded" : "NOASSERTION",
+  "licenseDeclared" : "NOASSERTION",
+  "name" : "troldal/OpenXLSX"
+}
+  ]
+}

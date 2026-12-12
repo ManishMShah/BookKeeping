@@ -1,0 +1,7 @@
+Package: boost-utility
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-io, boost-preprocessor, boost-throw-exception, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 44841480c1061862620cb76f112952d024c736fce7c171dd6ac88b214c99280e
+Description: Boost utility module

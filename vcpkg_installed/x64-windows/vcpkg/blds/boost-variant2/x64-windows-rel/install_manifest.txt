@@ -1,0 +1,6 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/include/boost/variant2/variant.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/include/boost/variant2.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/share/boost-1.92.0/variant2/boost_variant2.natvis
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/lib/cmake/boost_variant2-1.92.0/boost_variant2-targets.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/lib/cmake/boost_variant2-1.92.0/boost_variant2-config.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/lib/cmake/boost_variant2-1.92.0/boost_variant2-config-version.cmake

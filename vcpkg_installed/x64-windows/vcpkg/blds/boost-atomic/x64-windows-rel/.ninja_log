@@ -1,0 +1,5 @@
+# ninja log v7
+46	1149	8187521282339714	libs/atomic/CMakeFiles/boost_atomic.dir/src/lock_pool.cpp.obj	bf59d96a5f1a802b
+1155	1663	8187521298169212	stage/bin/boost_atomic-vc145-mt-x64-1_92.dll	ddbbf818f7e68f0c
+1155	1663	8187521298169212	stage/lib/boost_atomic-vc145-mt-x64-1_92.lib	ddbbf818f7e68f0c
+1664	3384	8187521298524672	CMakeFiles/install.util	79b375cb1e5cfff4

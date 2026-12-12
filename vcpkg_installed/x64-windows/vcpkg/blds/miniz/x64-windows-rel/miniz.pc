@@ -1,0 +1,13 @@
+prefix=C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/miniz_x64-windows
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include/miniz
+
+Name: miniz
+Description: 
+Version: 3.1.2
+URL: 
+
+Requires:
+Libs: -L${libdir} -lminiz
+Cflags: -I${includedir}

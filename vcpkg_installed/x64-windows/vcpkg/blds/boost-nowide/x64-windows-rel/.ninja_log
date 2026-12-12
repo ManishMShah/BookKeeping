@@ -1,0 +1,10 @@
+# ninja log v7
+56	4812	8187522177139787	libs/nowide/CMakeFiles/boost_nowide.dir/src/cstdio.cpp.obj	f9094fd93efed482
+39	5259	8187522176902670	libs/nowide/CMakeFiles/boost_nowide.dir/src/console_buffer.cpp.obj	6f1d609036fe81d1
+109	6278	8187522177706571	libs/nowide/CMakeFiles/boost_nowide.dir/src/filebuf.cpp.obj	aab59a91fb0e8f7e
+73	7229	8187522177332520	libs/nowide/CMakeFiles/boost_nowide.dir/src/cstdlib.cpp.obj	6e9249e5965dbf34
+4816	7552	8187522224777216	libs/nowide/CMakeFiles/boost_nowide.dir/src/stat.cpp.obj	10610c79a17f19cb
+130	7898	8187522177904802	libs/nowide/CMakeFiles/boost_nowide.dir/src/iostream.cpp.obj	b573a6d95c15f639
+7899	8432	8187522260230654	stage/bin/boost_nowide-vc145-mt-x64-1_92.dll	3ca9e733b5cfe02b
+7899	8432	8187522260230654	stage/lib/boost_nowide-vc145-mt-x64-1_92.lib	3ca9e733b5cfe02b
+8433	8837	8187522260942479	CMakeFiles/install.util	faba7d51b34c4ffb

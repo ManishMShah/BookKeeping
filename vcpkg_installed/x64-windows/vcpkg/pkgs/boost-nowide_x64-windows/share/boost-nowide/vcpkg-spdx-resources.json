@@ -1,0 +1,19 @@
+{
+  "packages": [
+{
+  "SPDXID" : "SPDXRef-resource-0",
+  "checksums" : 
+  [
+    {
+      "algorithm" : "SHA512",
+      "checksumValue" : "4d4a5fd98ca67269896c6a9a2f1a7ad464e66e39909e075b273e9817e994c57d9b937ecb487b66fe157145d6ca5d6504be777c4bef954abce83a5c23349b0642"
+    }
+  ],
+  "copyrightText" : "NOASSERTION",
+  "downloadLocation" : "git+https://github.com/boostorg/nowide@boost-1.92.0",
+  "licenseConcluded" : "NOASSERTION",
+  "licenseDeclared" : "NOASSERTION",
+  "name" : "boostorg/nowide"
+}
+  ]
+}

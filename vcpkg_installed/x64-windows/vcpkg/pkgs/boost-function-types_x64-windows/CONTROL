@@ -1,0 +1,7 @@
+Package: boost-function-types
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-core, boost-detail, boost-headers, boost-mpl, boost-preprocessor, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a0f10a9ac0ad33cdb8418b2e3c01b875dbc79244e28a4ed3ccf513e951d020f4
+Description: Boost function_types module

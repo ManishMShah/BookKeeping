@@ -1,0 +1,7 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/include/boost/tuple/detail/tuple_basic.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/include/boost/tuple/tuple.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/include/boost/tuple/tuple_comparison.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/include/boost/tuple/tuple_io.hpp
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/lib/cmake/boost_tuple-1.92.0/boost_tuple-targets.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/lib/cmake/boost_tuple-1.92.0/boost_tuple-config.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-tuple_x64-windows/lib/cmake/boost_tuple-1.92.0/boost_tuple-config-version.cmake

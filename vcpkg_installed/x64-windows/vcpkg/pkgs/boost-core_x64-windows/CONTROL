@@ -1,0 +1,7 @@
+Package: boost-core
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c774cf283834ce3b8a0596b75cac20548f4034b29e3f06f0dcf8047372da2624
+Description: Boost core module

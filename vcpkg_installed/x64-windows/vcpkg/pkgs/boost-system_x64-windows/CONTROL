@@ -1,0 +1,7 @@
+Package: boost-system
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-compat, boost-config, boost-headers, boost-mp11, boost-throw-exception, boost-variant2, boost-winapi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 7c262be35e751532edf7f063c29b9f14edd56a35e176daa1f3565f6f27b424c0
+Description: Boost system module

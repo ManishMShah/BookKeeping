@@ -1,0 +1,38 @@
+RowType,Date,TxnID,Account,Type,Side,Amount,Description
+ACCOUNT,,,Cash,Asset,,,
+ACCOUNT,,,Bank Account,Asset,,,
+ACCOUNT,,,Accounts Receivable,Asset,,,
+ACCOUNT,,,Inventory,Asset,,,
+ACCOUNT,,,Equipment,Asset,,,
+ACCOUNT,,,Accounts Payable,Liability,,,
+ACCOUNT,,,Loans Payable,Liability,,,
+ACCOUNT,,,Owner Capital,Equity,,,
+ACCOUNT,,,Owner Drawings,Equity,,,
+ACCOUNT,,,Sales Revenue,Revenue,,,
+ACCOUNT,,,Service Income,Revenue,,,
+ACCOUNT,,,Cost of Goods Sold,Expense,,,
+ACCOUNT,,,Rent Expense,Expense,,,
+ACCOUNT,,,Utilities Expense,Expense,,,
+ACCOUNT,,,Salaries & Wages,Expense,,,
+ACCOUNT,,,Office Supplies,Expense,,,
+ACCOUNT,,,Marketing & Advertising,Expense,,,
+TXN,2026-01-01,T001,Bank Account,,Debit,50000.00,Initial owner capital deposit
+TXN,2026-01-01,T001,Owner Capital,,Credit,50000.00,Initial owner capital deposit
+TXN,2026-01-03,T002,Equipment,,Debit,8500.00,Purchase office computers and furniture
+TXN,2026-01-03,T002,Bank Account,,Credit,8500.00,Purchase office computers and furniture
+TXN,2026-01-05,T003,Inventory,,Debit,12000.00,Purchase inventory on credit
+TXN,2026-01-05,T003,Accounts Payable,,Credit,12000.00,Purchase inventory on credit
+TXN,2026-01-10,T004,Bank Account,,Debit,9500.00,Customer product sales
+TXN,2026-01-10,T004,Sales Revenue,,Credit,9500.00,Customer product sales
+TXN,2026-01-10,T005,Cost of Goods Sold,,Debit,4200.00,Record COGS for T004 sales
+TXN,2026-01-10,T005,Inventory,,Credit,4200.00,Record COGS for T004 sales
+TXN,2026-01-15,T006,Accounts Receivable,,Debit,4000.00,Invoiced client for consulting services
+TXN,2026-01-15,T006,Service Income,,Credit,4000.00,Invoiced client for consulting services
+TXN,2026-01-20,T007,Rent Expense,,Debit,2500.00,Monthly office rent
+TXN,2026-01-20,T007,Bank Account,,Credit,2500.00,Monthly office rent
+TXN,2026-01-25,T008,Utilities Expense,,Debit,450.75,Electricity and internet bill
+TXN,2026-01-25,T008,Cash,,Credit,450.75,Electricity and internet bill
+TXN,2026-01-28,T009,Accounts Payable,,Debit,6000.00,Partial payment to inventory supplier
+TXN,2026-01-28,T009,Bank Account,,Credit,6000.00,Partial payment to inventory supplier
+TXN,2026-01-31,T010,Salaries & Wages,,Debit,5500.00,January staff payroll
+TXN,2026-01-31,T010,Bank Account,,Credit,5500.00,January staff payroll

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-dbg/cmake_install.cmake",
+		"C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/openxlsx/x64-windows-dbg/OpenXLSX/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,7 @@
+Package: boost-type-traits
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 258976c002537dd0db10a2ec92253a51d94cf57248bb399b63c0bd9a350eaad2
+Description: Boost type_traits module

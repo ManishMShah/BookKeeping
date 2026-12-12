@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/boost-predef/x64-windows-rel/cmake_install.cmake",
+		"C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/boost-predef/x64-windows-rel/libs/predef/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

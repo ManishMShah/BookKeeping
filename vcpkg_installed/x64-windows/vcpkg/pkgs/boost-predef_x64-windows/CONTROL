@@ -1,0 +1,7 @@
+Package: boost-predef
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6bc3c4bdc17523d960f846152f2f479b94e101eba3d21f1ad452c2d5b0b21028
+Description: Boost predef module

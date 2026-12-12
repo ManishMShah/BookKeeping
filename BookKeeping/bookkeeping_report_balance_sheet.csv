@@ -1,0 +1,17 @@
+AsOfDate,2026-12-12
+Section,Account,Balance
+Liability,Accounts Payable,6000.00
+Asset,Accounts Receivable,4000.00
+Asset,Bank Account,37000.00
+Asset,Cash,-450.75
+Asset,Equipment,8500.00
+Asset,Inventory,7800.00
+Liability,Loans Payable,0.00
+Equity,Owner Capital,50000.00
+Equity,Owner Drawings,0.00
+Equity,Current Period Net Income,849.25
+Summary,Total Assets,56849.25
+Summary,Total Liabilities,6000.00
+Summary,Total Equity,50849.25
+Summary,Total Liabilities & Equity,56849.25
+Status,Balanced,YES

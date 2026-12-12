@@ -1,0 +1,2 @@
+Line,TxnID,Severity,Problem,Suggestion
+0,LEDGER,WARNING,Abnormal negative balance in Asset account 'Cash' (-450.75).,Check if Debit and Credit sides were reversed on an entry for 'Cash'.

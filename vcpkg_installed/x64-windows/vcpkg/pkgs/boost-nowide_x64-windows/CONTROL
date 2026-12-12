@@ -1,0 +1,7 @@
+Package: boost-nowide
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-filesystem, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: bddcaae53c0a79bd64dae5667299c6ad87c3895f1cb1280910a90408af10b0f8
+Description: Boost nowide module

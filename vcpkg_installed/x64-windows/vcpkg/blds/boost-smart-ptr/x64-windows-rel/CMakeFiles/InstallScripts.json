@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/boost-smart-ptr/x64-windows-rel/cmake_install.cmake",
+		"C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/boost-smart-ptr/x64-windows-rel/libs/smart_ptr/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

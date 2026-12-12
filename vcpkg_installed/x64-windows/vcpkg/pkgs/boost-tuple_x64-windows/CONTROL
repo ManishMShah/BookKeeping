@@ -1,0 +1,7 @@
+Package: boost-tuple
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a901f2926d89a5b66bf118d8b7fe22a1ea8572c9c033da75617c7fcadc9f6ace
+Description: Boost tuple module

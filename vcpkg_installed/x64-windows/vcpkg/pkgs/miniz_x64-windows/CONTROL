@@ -1,0 +1,7 @@
+Package: miniz
+Version: 3.1.2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a91d7c0cf20c82e7db12c82a553b059f0c70a74eb1815978ae56510e944ae168
+Description: Single C source file zlib-replacement library

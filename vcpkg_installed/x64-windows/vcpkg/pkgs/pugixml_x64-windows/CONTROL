@@ -1,0 +1,7 @@
+Package: pugixml
+Version: 1.16
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a866a6819df74f7b9e3ac3e003441b0f20434789395b9df0fe852ff9a6f09ce0
+Description: Light-weight, simple and fast XML parser for C++ with XPath support

@@ -1,0 +1,4 @@
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-headers_x64-windows/include/boost/headers/.gitkeep
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-headers_x64-windows/lib/cmake/boost_headers-1.92.0/boost_headers-targets.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-headers_x64-windows/lib/cmake/boost_headers-1.92.0/boost_headers-config.cmake
+C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-headers_x64-windows/lib/cmake/boost_headers-1.92.0/boost_headers-config-version.cmake

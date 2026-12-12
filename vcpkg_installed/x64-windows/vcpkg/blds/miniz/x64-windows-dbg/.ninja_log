@@ -1,0 +1,8 @@
+# ninja log v7
+42	912	8187517118680102	CMakeFiles/miniz.dir/miniz.c.obj	1596b3b826d7aa96
+137	985	8187517119628482	CMakeFiles/miniz.dir/miniz_tdef.c.obj	79fbf931f87982d8
+121	1023	8187517119470416	CMakeFiles/miniz.dir/miniz_tinfl.c.obj	702c342f140978db
+93	1266	8187517119211926	CMakeFiles/miniz.dir/miniz_zip.c.obj	8c7580e7c0b6d130
+1267	2121	8187517139005314	C:/Users/CW/source/repos/BookKeeping/vcpkg_installed/x64-windows/vcpkg/blds/miniz/src/3.1.2-aabff68344.clean/bin/miniz.dll	5ffd74bb9de1e5c1
+1267	2121	8187517139005314	miniz.lib	5ffd74bb9de1e5c1
+2122	2472	8187517139480355	CMakeFiles/install.util	d19d8dc8c8cefcb7

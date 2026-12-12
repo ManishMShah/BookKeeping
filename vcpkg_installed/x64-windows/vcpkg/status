@@ -1,0 +1,354 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 41485abe339954d0035e2817749e2c78e5c010a76b8ef38bf0c6c7f00d3c4bb2
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2025-08-07
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5404df7b87278f7bc75eed94fdfcae6f5dc8d3f0af97b9614cae4a56fee50929
+Status: install ok installed
+
+Package: pugixml
+Version: 1.16
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a866a6819df74f7b9e3ac3e003441b0f20434789395b9df0fe852ff9a6f09ce0
+Description: Light-weight, simple and fast XML parser for C++ with XPath support
+Status: install ok installed
+
+Package: miniz
+Version: 3.1.2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a91d7c0cf20c82e7db12c82a553b059f0c70a74eb1815978ae56510e944ae168
+Description: Single C source file zlib-replacement library
+Status: install ok installed
+
+Package: vcpkg-boost
+Version: 2026-08-21
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 2e8ef19f381031c0f2908d1eced19ba2bf0759d5534cdb24cf155923755a6b99
+Status: install ok installed
+
+Package: boost-uninstall
+Version: 1.92.0
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 61c819a085501a9f1c5b78ce6f55fa7a3bd2481c400d62f1bcc367e45c0fe686
+Description: Internal vcpkg port used to uninstall Boost
+Status: install ok installed
+
+Package: boost-cmake
+Version: 1.92.0
+Depends: boost-uninstall, vcpkg-boost
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 84f9602aba5b0741ca8ab1b2d93134aec03cffcd94c6ffb7547760e5ebb5106c
+Description: Boost cmake module
+Status: install ok installed
+
+Package: boost-headers
+Version: 1.92.0
+Depends: boost-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e9ae2d95825943dbb37dde932afe3fdfe0e54b1e29ea5268f9ba3b76139b8c39
+Description: Boost headers module
+Status: install ok installed
+
+Package: boost-config
+Version: 1.92.0
+Depends: boost-cmake, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6c749fe54c99879c706586c68bffa7c4421d6b0d92ac259b6d6fa1f9a1070db6
+Description: Boost config module
+Status: install ok installed
+
+Package: boost-predef
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6bc3c4bdc17523d960f846152f2f479b94e101eba3d21f1ad452c2d5b0b21028
+Description: Boost predef module
+Status: install ok installed
+
+Package: boost-winapi
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers, boost-predef
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a5dd0e32d7dbb4209e9afe9f003caf3bc4020c44be211e26564a34a31cc44302
+Description: Boost winapi module
+Status: install ok installed
+
+Package: boost-type-traits
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 258976c002537dd0db10a2ec92253a51d94cf57248bb399b63c0bd9a350eaad2
+Description: Boost type_traits module
+Status: install ok installed
+
+Package: boost-mp11
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f71a618515868780dddd0dbcb6f3b228f77ac88dda7337ab927b1517d628c864
+Description: Boost mp11 module
+Status: install ok installed
+
+Package: boost-assert
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: dc79188c94cfcd3f021692ae7ca854f0e93355824c4d20cf9a96575e592940f6
+Description: Boost assert module
+Status: install ok installed
+
+Package: boost-variant2
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-mp11
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b336aa9ee1dc6c3b0357294b6ffa23d8345164b756787c6e87fc0599757df5b9
+Description: Boost variant2 module
+Status: install ok installed
+
+Package: boost-throw-exception
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 709022cb78a929c959771dab4ae64970fd5151c6646b16997d2050329fecb64f
+Description: Boost throw_exception module
+Status: install ok installed
+
+Package: boost-compat
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 966f8c4276500e2889c22650dbe99c1ae9b9699bc23a8700087a8b4a55b539cb
+Description: Boost compat module
+Status: install ok installed
+
+Package: boost-system
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-compat, boost-config, boost-headers, boost-mp11, boost-throw-exception, boost-variant2, boost-winapi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 7c262be35e751532edf7f063c29b9f14edd56a35e176daa1f3565f6f27b424c0
+Description: Boost system module
+Status: install ok installed
+
+Package: boost-core
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c774cf283834ce3b8a0596b75cac20548f4034b29e3f06f0dcf8047372da2624
+Description: Boost core module
+Status: install ok installed
+
+Package: boost-smart-ptr
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6c5da95b0105a62f5970db22113e75fc17ae4b40f10f1d38803cc615acc03b3c
+Description: Boost smart_ptr module
+Status: install ok installed
+
+Package: boost-scope
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a6377d14fbec3c87fbcbdcc62eee8ebce78f02fc8712dbdf265e5da91f6b42dd
+Description: Boost scope module
+Status: install ok installed
+
+Package: boost-preprocessor
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: df24dc49739859e39ce6957ad9ebb501d3c416b0c16a89f7843dbf37b94a0941
+Description: Boost preprocessor module
+Status: install ok installed
+
+Package: boost-io
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 609e9672d20b62aa610c5eaea9fe9852c7d67c0dcda3f7d6e4ca526ef5d188db
+Description: Boost io module
+Status: install ok installed
+
+Package: boost-utility
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-io, boost-preprocessor, boost-throw-exception, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 44841480c1061862620cb76f112952d024c736fce7c171dd6ac88b214c99280e
+Description: Boost utility module
+Status: install ok installed
+
+Package: boost-optional
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-throw-exception, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f692c908127348745cae2c571078c50a2ec0c15d0781da635ee93197f72d7d9f
+Description: Boost optional module
+Status: install ok installed
+
+Package: boost-mpl
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-predef, boost-preprocessor, boost-type-traits, boost-utility
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 29a11df9b736e6e9c22d15787965ffc2c173e3f8c4e043cbfbe506fe1daa9197
+Description: Boost mpl module
+Status: install ok installed
+
+Package: boost-typeof
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 9a876757d572f9953d52063f9897e28ce9c1d8a50b9050ef1c00379f82fc8c7c
+Description: Boost typeof module
+Status: install ok installed
+
+Package: boost-tuple
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a901f2926d89a5b66bf118d8b7fe22a1ea8572c9c033da75617c7fcadc9f6ace
+Description: Boost tuple module
+Status: install ok installed
+
+Package: boost-detail
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-preprocessor, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a965bbbc22f68465f04b7df14157402ac9d27e0a3aae82fc22b7f5c549ae0842
+Description: Boost detail module
+Status: install ok installed
+
+Package: boost-function-types
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-core, boost-detail, boost-headers, boost-mpl, boost-preprocessor, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a0f10a9ac0ad33cdb8418b2e3c01b875dbc79244e28a4ed3ccf513e951d020f4
+Description: Boost function_types module
+Status: install ok installed
+
+Package: boost-describe
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers, boost-mp11
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 3910eaac29c2a870eb27f6fb74cc2fae5e18a60327a5df0641868675664a6b9f
+Description: Boost describe module
+Status: install ok installed
+
+Package: boost-container-hash
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-describe, boost-headers, boost-mp11
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a50d225a8ea17b9a24c259a68ec8c092b89705099a2f18586638e3f3837fe7d9
+Description: Boost container_hash module
+Status: install ok installed
+
+Package: boost-fusion
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-container-hash, boost-core, boost-function-types, boost-headers, boost-mpl, boost-preprocessor, boost-tuple, boost-type-traits, boost-typeof, boost-utility
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 652c627a28eec10272053b0f5d011354291442cbdcef384ea60f7988000b732d
+Description: Boost fusion module
+Status: install ok installed
+
+Package: boost-concept-check
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-headers, boost-preprocessor, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 02b0f14fee28f4e1ce8446140744721dc760375adfcfd4738c37cd63e2c2b49e
+Description: Boost concept_check module
+Status: install ok installed
+
+Package: boost-iterator
+Version: 1.92.0
+Depends: boost-cmake, boost-concept-check, boost-config, boost-core, boost-detail, boost-fusion, boost-headers, boost-mp11, boost-mpl, boost-optional, boost-type-traits, boost-utility
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 2e93974bb98d9d7d653db61da67cfc358ca1383aa5e2106b87c0af01e14e996b
+Description: Boost iterator module
+Status: install ok installed
+
+Package: boost-align
+Version: 1.92.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b454cd7282a1de1fd807ab6c93099a7305f456939585f1cd694b2d69ee94fef5
+Description: Boost align module
+Status: install ok installed
+
+Package: boost-atomic
+Version: 1.92.0
+Depends: boost-align, boost-assert, boost-cmake, boost-config, boost-headers, boost-predef, boost-preprocessor, boost-type-traits, boost-winapi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 54ae67cd508e1e2103c0f940052ce86e551e344448e46d734c89e5fc940e3518
+Description: Boost atomic module
+Status: install ok installed
+
+Package: boost-filesystem
+Version: 1.92.0
+Depends: boost-assert, boost-atomic, boost-cmake, boost-config, boost-container-hash, boost-core, boost-detail, boost-headers, boost-io, boost-iterator, boost-predef, boost-scope, boost-smart-ptr, boost-system, boost-type-traits, boost-winapi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: dbf463f2e054a4ad4797a9d19659b02ee09b6379d650b54c37a3ec2f83f2d10a
+Description: Boost filesystem module
+Status: install ok installed
+
+Package: boost-nowide
+Version: 1.92.0
+Depends: boost-cmake, boost-config, boost-filesystem, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: bddcaae53c0a79bd64dae5667299c6ad87c3895f1cb1280910a90408af10b0f8
+Description: Boost nowide module
+Status: install ok installed
+
+Package: openxlsx
+Version: 0.5.1
+Depends: boost-nowide, miniz, pugixml, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6584810d545075d8446c2303ff16c36cc9d8bb8ca599df5803d706d534d12ca3
+Description: OpenXLSX is a C++ library for reading, writing, creating and modifying Microsoft Excel® files, with the .xlsx format.
+Status: install ok installed
+
